@@ -1,4 +1,4 @@
-# <img width="384" height="163" alt="Wally" src="https://github.com/user-attachments/assets/3d7e8be1-2439-43f7-8b68-bfcd6381cc60" />
+# Wally
 
 <img width="642" height="642" alt="Frontfacing Wally" src="https://github.com/user-attachments/assets/b44fe7e3-68f1-4ec6-a60a-6e8752054e5b" />
 
