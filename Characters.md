@@ -20,4 +20,4 @@ Wally is a pink worm with 3 sideway stripes along his body. When Wally is posses
 - He loves digging.
 - He originated from Eggum's unreleased worm comic.
 - He is the first character added to the mod.
-- He can be seen on the title screen.
+- He can also be seen on the title screen.
